@@ -108,4 +108,4 @@ Possible improvements include permanent budget storage, spending charts, additio
 - **Student ID:** GH1040369
 - **Course:** Advanced Programming
 - **Project:** Personal Finance Tracker
-- **GitHub Repository:** [Insert Repository Link]
+- **GitHub Repository:** https://github.com/jahanvikumar570-afk/FinanceTracker.git
